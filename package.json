@@ -1,0 +1,26 @@
+{
+  "name": "@xeh/xehkit",
+  "version": "0.1.0",
+  "description": "Small, standalone React components extracted from the XEH website: navbar, people card, video container, what-we-build section, and footer.",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "exports": {
+    "./xehkit.css": "./xehkit.css"
+  },
+  "files": [
+    "components",
+    "xehkit.css",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "next": ">=15",
+    "react": ">=19",
+    "react-dom": ">=19"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.com/xehhq/XEHkit.git"
+  }
+}
