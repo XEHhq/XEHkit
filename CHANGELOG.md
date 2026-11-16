@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.4.0] - 2026-11-16
+
+### Added
+- `MegaNav`: marketing nav with hover and focus mega menus. Blurred,
+  rounded panel with a featured row and grouped columns; keyboard
+  reachable, Escape closes, outside click closes, mobile sheet below
+  1024px.
+- `Hero`: full-height marketing hero with a display headline,
+  supporting line, pill calls to action, and a visual slot. Ships with
+  an original atmospheric gradient and a light tone for light pages.
+- `.font-body` helper class in `xehkit.css`, next to `.font-primary`.
+
 ## [0.3.0] - 2026-11-16
 
 ### Added

@@ -1,6 +1,6 @@
 {
   "name": "@xeh/xehkit",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Small, standalone React components extracted from the XEH website: navbar, people card, video container, what-we-build section, and footer.",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",

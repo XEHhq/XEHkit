@@ -13,6 +13,8 @@ carry no site-specific imports; they only need the design tokens in
 | Component | Directory | What it is |
 |-----------|-----------|------------|
 | `Navbar` | `components/navbar` | Floating pill navbar with brand, links, and tools islands plus a mobile sheet. |
+| `MegaNav` | `components/mega-nav` | Marketing nav with hover and focus mega menus, featured row, grouped columns, and a mobile sheet. |
+| `Hero` | `components/hero` | Full-height marketing hero with display headline, supporting line, pill CTAs, and a visual slot. |
 | `PeopleCard` | `components/people-card` | Auto-advancing portrait and info card with swipe, scroll handle, and keyboard control. |
 | `VideoContainer` | `components/video-container` | Video frame with scroll reveal and a zoom/unzoom full screen view. |
 | `WhatWeBuild` | `components/what-we-build` | Lead paragraph plus a grid of numbered cards. |

@@ -64,6 +64,10 @@
   font-weight: 400;
 }
 
+.font-body {
+  font-family: var(--font-body);
+}
+
 .container-site {
   margin-inline: auto;
   max-width: var(--max-width);
