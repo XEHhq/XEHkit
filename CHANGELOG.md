@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.4.2] - 2026-11-16
+
+### Fixed
+- `Hero`: the copy row now starts under the headline instead of
+  bottom-aligning against a tall visual, which left a dead gap on wide
+  cards.
+- `MegaNav`: the brand and the triggers form the left cluster of the
+  bar, with the login and sign up pills pinned right, matching the
+  reference bar's rhythm.
+
 ## [0.4.1] - 2026-11-16
 
 ### Fixed

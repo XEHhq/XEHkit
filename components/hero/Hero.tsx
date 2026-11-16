@@ -81,7 +81,7 @@ export function Hero({
         >
           {headline}
         </h1>
-        <div className="mt-10 flex flex-col gap-10 lg:mt-14 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
+        <div className="mt-8 flex flex-col gap-10 lg:mt-10 lg:flex-row lg:items-start lg:justify-between lg:gap-16">
           <div className="max-w-xs">
             {subheadline ? (
               <p className={`text-lg leading-6 ${subColor}`}>{subheadline}</p>

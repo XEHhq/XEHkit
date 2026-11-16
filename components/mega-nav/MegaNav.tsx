@@ -173,22 +173,22 @@ export function MegaNav({
 
   return (
     <header ref={rootRef} className="relative z-40 w-full">
-      {/* Desktop bar */}
+      {/* Left cluster: brand and triggers. Actions stay pinned right. */}
       <div className="mx-auto hidden h-[4.5rem] w-full max-w-[62.5rem] items-center justify-between gap-2 px-4 sm:px-6 lg:flex lg:px-0">
-        <Link
-          href={brandHref}
-          aria-label={`${brand} home`}
-          className={`flex items-center gap-2.5 font-primary text-lg tracking-wide ${text}`}
-        >
-          {logo ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={logo} alt="" aria-hidden className="h-6 w-6" />
-          ) : null}
-          <span>{brand}</span>
-        </Link>
+        <div className="flex items-center gap-8">
+          <Link
+            href={brandHref}
+            aria-label={`${brand} home`}
+            className={`flex items-center gap-2.5 font-primary text-lg tracking-wide ${text}`}
+          >
+            {logo ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={logo} alt="" aria-hidden className="h-6 w-6" />
+            ) : null}
+            <span>{brand}</span>
+          </Link>
 
-        {/* Triggers, panel, and actions */}
-        <div className="flex items-center gap-1">
+          {/* Triggers and their panel, one hover region */}
           <nav aria-label="Primary" className="flex items-center gap-1">
             {menus.map((menu, index) => (
               <div
@@ -250,8 +250,9 @@ export function MegaNav({
               </div>
             </div>
           ) : null}
+        </div>
 
-          <div className="ml-3 flex shrink-0 items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
             <Link
               href={loginHref}
               className={`rounded-full px-6 py-2.5 text-base font-medium leading-[22px] transition-colors ${loginCls}`}
@@ -265,7 +266,6 @@ export function MegaNav({
               {signupLabel}
             </Link>
           </div>
-        </div>
       </div>
 
       {/* Mobile bar */}
