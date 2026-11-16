@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.3.0] - 2026-11-16
+
+### Added
+- `Navbar` gained a `lockScroll` prop, default `true`. Pass `false` to keep the host page in charge of scroll, which is what previews and embeds need.
+
 ## [0.2.0] - 2026-11-16
 
 ### Changed

@@ -26,6 +26,13 @@ export type NavbarProps = {
   gitlabUrl?: string;
   /** Label for the GitLab link. Defaults to "GitLab". */
   gitlabLabel?: string;
+  /**
+   * Lock page scroll while the mobile sheet is open. Defaults to true,
+   * which suits a page navbar. Pass false when the navbar is embedded in
+   * a frame on someone else's page, so the embed never freezes the
+   * host page's scroll.
+   */
+  lockScroll?: boolean;
 };
 
 function CornerArrow({ className = "h-3 w-3" }: { className?: string }) {
@@ -57,7 +64,8 @@ function hashFromHref(href: string) {
 /**
  * Floating pill navbar with separated brand, links, and tools islands.
  * The links island hides below 1024px and becomes a full-screen sheet
- * below the header, with body scroll locked while it is open.
+ * below the header, with body scroll locked while it is open unless
+ * lockScroll is false.
  */
 export function Navbar({
   brand,
@@ -68,6 +76,7 @@ export function Navbar({
   tools,
   gitlabUrl,
   gitlabLabel = "GitLab",
+  lockScroll = true,
 }: NavbarProps) {
   const pathname = usePathname();
   const [hash, setHash] = useState("");
@@ -97,17 +106,19 @@ export function Navbar({
     };
   }, []);
 
-  // Close the sheet on route change and lock body scroll while it is open.
+  // Close the sheet on route change.
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
 
+  // Lock body scroll while the sheet is open, when the host page allows it.
   useEffect(() => {
+    if (!lockScroll) return;
     document.documentElement.style.overflow = open ? "hidden" : "";
     return () => {
       document.documentElement.style.overflow = "";
     };
-  }, [open]);
+  }, [open, lockScroll]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
