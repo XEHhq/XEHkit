@@ -1,8 +1,8 @@
 # XEHkit
 
-Small, standalone React components I extracted from the XEH website. Every
-component lives in its own directory with a `description.md` that explains
-what it does, its props, and how to use it.
+XEHkit is my component library for Next.js, the second product released by
+XEH after DEVdots. Every component lives in its own directory with a
+`description.md` that explains what it does, its props, and how to use it.
 
 Built with Next.js 15, React 19, and Tailwind CSS v4 in mind. The components
 carry no site-specific imports; they only need the design tokens in
@@ -52,10 +52,11 @@ back to system stacks.
 
 ## License
 
-XEH Product License. Personal use is free. Public showcase requires credit
-to XEH. Commercial use requires a paid license. See `LICENSE`.
+XEH Product License. Free for open source projects, personal projects, and
+portfolios, with credit appreciated but not required and no contribution
+requirement. Commercial use requires a paid license. See `LICENSE`.
 
 ## Contributing
 
 Open an issue on the GitLab project with the component you want changed and
-why. I keep the surface small on purpose: five components, no extras.
+why.

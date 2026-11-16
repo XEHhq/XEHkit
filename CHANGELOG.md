@@ -1,6 +1,20 @@
 # Changelog
 
-## [Unreleased]
+## [0.2.0] - 2026-11-16
+
+### Changed
+- README rewritten: XEHkit is a Next.js component library, the second
+  product released by XEH after DEVdots, not a small fixed collection.
+- LICENSE rewritten to the current XEH Product License: free for open
+  source projects, personal projects, and portfolios, credit appreciated
+  but not required, no contribution requirement. Commercial use,
+  including company websites, requires a paid license.
+
+### Removed
+- The "five components, no extras" line from the README. XEHkit is a
+  library and the surface grows with the product, not a fixed small set.
+
+## [0.1.0] - 2026-11-15
 
 ### Added
 - `Navbar`: floating pill navbar with brand, links, and tools islands, mobile sheet, hash-aware active state.
