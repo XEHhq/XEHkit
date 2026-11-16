@@ -117,14 +117,14 @@ export function MegaNav({
         setSheetOpen(false);
         return;
       }
-      setOpen((current) => {
-        if (current !== null) triggerRefs.current[current]?.focus();
-        return null;
-      });
+      if (open !== null) {
+        triggerRefs.current[open]?.focus();
+        setOpen(null);
+      }
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [sheetOpen]);
+  }, [sheetOpen, open]);
 
   // Outside pointer down closes the open panel.
   useEffect(() => {

@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1] - 2026-11-16
+
+### Fixed
+- `MegaNav` Escape handler no longer focuses the trigger inside a
+  state updater. It reads the open index directly, then closes and
+  returns focus to the trigger that opened the panel.
+
 ## [0.4.0] - 2026-11-16
 
 ### Added
